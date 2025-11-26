@@ -1,0 +1,42 @@
+.nav-link {
+    color: #333;
+    font-weight: 500;
+}
+
+.nav-link:hover {
+    color: #4F46E5; /* Indigo */
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Navbar */
+nav {
+    background: #fff;
+    border-bottom: 1px solid #ddd;
+}
+
+nav ul {
+    list-style: none;
+}
+
+nav a {
+    text-decoration: none;
+    padding: 6px 10px;
+    font-weight: 600;
+    color: #333;
+}
+
+nav a:hover {
+    color: #4F46E5;
+}
+
+/* Container */
+.container {
+    max-width: 1100px;
+    margin: auto;
+}
